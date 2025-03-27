@@ -3,7 +3,7 @@
 Mend is a simple HTML template processor designed to, but not limited to be used to generate static websites.
 
 > [!IMPORTANT]
-> Mend writes into **stdout** instead of a file. This is **not** a limitation, it's an [important advantage](#outputs-to-stdout).
+> Mend writes into **stdout** instead of a file. This is **not** a limitation, it's an [important advantage](#taking-advantage-of-stdout).
 
 > [!TIP]
 > If you are on Linux, you can also provide inputs from a file using tools like [jq](https://jqlang.org/):
@@ -13,6 +13,15 @@ Mend is a simple HTML template processor designed to, but not limited to be used
 > ```
 >
 > This will pass the contents of `<input.json>` file as parameters for `<input.html>`
+
+<!-- vim-markdown-toc GFM -->
+
+- [Example](#example)
+- [Taking advantage of stdout](#taking-advantage-of-stdout)
+  - [Writing to a file](#writing-to-a-file)
+  - [Using in tools](#using-in-tools)
+
+<!-- vim-markdown-toc -->
 
 # Example
 
