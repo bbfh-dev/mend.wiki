@@ -1,5 +1,8 @@
 # 🔩 Welcome to the Mend wiki!
 
+> [!IMPORTANT]
+> The wiki is currently at version [v1.0.0-alpha.1](https://github.com/bbfh-dev/mend/tree/v1.0.0-alpha.1) (Hopefully it's up-to-date)
+
 Mend is a simple HTML template processor designed to, but not limited to be used to generate static websites.
 
 The produced HTML is always consistently formatted and sorted.
